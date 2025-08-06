@@ -1,4 +1,4 @@
-🥗 NutriHelp AI – Your Smart Diet & Fitness Companion
+#NutriHelp AI – Your Smart Diet & Fitness Companion
 NutriHelp AI is a personalized health and wellness assistant powered by advanced LLM techniques. It helps users achieve their fitness goals through intelligent diet planning, structured recommendations, and emotional support — all within one seamless AI experience.
 
 🚀 What It Does
